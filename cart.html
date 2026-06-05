@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css ">
+<title>Shopping Cart - ShopEase</title>
+
+<style>
+
+
+/* Cart Section */
+.cart-section{
+    padding:40px;
+    margin-bottom: 40px;
+}
+
+.cart-section h1{
+    text-align:center;
+}
+
+/* Cart Table */
+table{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+    margin-top:30px;
+}
+
+th, td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    background:#333;
+    color:white;
+}
+
+.remove{
+    color:red;
+    cursor:pointer;
+}
+
+/* Total Section */
+.total{
+    margin-top:20px;
+    text-align:right;
+    font-size:20px;
+}
+
+.checkout-btn{
+    margin-top:20px;
+    float:right;
+    padding:10px 20px;
+    background:#333;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    background:orange;
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="nav-left">
+    <div class="logo"><a href="index.html"><span class="logo-icon">🛒</span><span class="logo-text">Shop<span class="logo-ease">Ease</span></span></a></div>
+</div>
+
+<div class="nav-center">
+    <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="category.html">Category</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+
+<div class="nav-right">
+    <ul>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Sign Up</a></li>
+    </ul>
+</div>
+
+</nav>
+
+</header>
+
+<!-- Cart Section -->
+
+<section class="cart-section">
+
+<h1>Your Shopping Cart</h1>
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Price</th>
+<th>Quantity</th>
+<th>Total</th>
+<th>Remove</th>
+</tr>
+
+<tr>
+<td>Wireless Headphones</td>
+<td>$49</td>
+<td>1</td>
+<td>$49</td>
+<td class="remove"><span class="remove" data-id="1">❌</span></td>
+</tr>
+
+<tr>
+<td>Smart Watch</td>
+<td>$79</td>
+<td>1</td>
+<td>$79</td>
+<td class="remove"><span class="remove" data-id="2">❌</span></td>
+</tr>
+
+</table>
+
+<div class="total">
+<strong>Grand Total: $128</strong>
+</div>
+
+<button class="checkout-btn"><a href="/checkout.html" style="color: white; text-decoration: none;">Proceed to Checkout</a></button>
+
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h3>FOOTER MENU</h3>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="shop.html">Products</a></li>
+        <li><a href="category.html">Collection</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQ's</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li><a href="Terms&Conditions.html">Refund Policy</a></li>
+        <li><a href="Terms&Conditions.html">Privacy Policy</a></li>
+        <li><a href="Terms&Conditions.html">Shipping Policy</a></li>
+        <li><a href="Terms&Conditions.html">Terms of Service</a></li>
+        <li><a href="contact.html">Contact Information</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Stay Connected</h3>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Shopease, Powered by Shopify</p>
+    <a class="footer-bottom-link" href="Terms&Conditions.html">Terms and Policies</a>
+  </div>
+</footer>
+
+</body>
+<script src="script.js"></script>
+
+
+</html>
