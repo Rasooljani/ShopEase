@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>ShopEase - Online Store</title>
+
+<style>
+
+
+/* Categories */
+.categories{
+    background:white;
+    padding:30px;
+    text-align:center;
+    margin-top: 50px;
+}
+
+.cat-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.cat{
+    background:#eee;
+    padding:20px;
+    width:150px;
+    border-radius:5px;
+}
+.cat:hover{
+    background:#724e4e;
+    cursor:pointer;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="nav-left">
+        <div class="logo"><a href="index.html"><span class="logo-icon">🛒</span><span class="logo-text">Shop<span class="logo-ease">Ease</span></span></a></div>
+    </div>
+    <div class="nav-center">
+        <ul>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="category.html">Category</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div class="nav-right">
+        <ul>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Sign Up</a></li>
+        </ul>
+    </div>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-badge">🎉 Now serving 1000+ local shops</div>
+  <h1>Shop Local, <span>Shop Easy</span></h1>
+  <p>Discover amazing products from trusted local shops. Check availability, place orders, and get them delivered to your doorstep.</p>
+  <div class="hero-actions">
+    <a class="hero-button primary" href="shop.html">Explore Shops</a>
+    <a class="hero-button secondary" href="register.html">Become a Seller</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-dots">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-meta">
+      <span>10k+ Happy Customers</span>
+      <span>⭐ 4.8 Rating</span>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Products -->
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-container">
+
+<div class="product">
+<img src="/image/headphone.png">
+<h3>Wireless Headphones</h3>
+<p>$49</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="/image/smartwatch.png">
+<h3>Smart Watch</h3>
+<p>$79</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="/image/runninshoes.png">
+<h3>Running Shoes</h3>
+<p>$59</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="/image/laptopbag.png">
+<h3>Laptop Backpack</h3>
+<p>$35</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+  <div class="category-intro">
+    <h2>Shop by Category</h2>
+    <p>Find what you need, faster</p>
+  </div>
+  <div class="category-grid">
+    <a class="category-card electronics" href="Electronics.html">
+      <span class="category-icon">📱</span>
+      <span class="category-label">Electronics</span>
+    </a>
+    <a class="category-card fashion" href="Fashion.html">
+      <span class="category-icon">👕</span>
+      <span class="category-label">Fashion</span>
+    </a>
+    <a class="category-card shoes" href="Shoes.html">
+      <span class="category-icon">👞</span>
+      <span class="category-label">Shoes</span>
+    </a>
+    <a class="category-card accessories" href="Accessories.html">
+      <span class="category-icon">👜</span>
+      <span class="category-label">Accessories</span>
+    </a>
+    <a class="category-card home" href="Home-Living.html">
+      <span class="category-icon">🏠</span>
+      <span class="category-label">Home & Living</span>
+    </a>
+    <a class="category-card sports" href="Sports.html">
+      <span class="category-icon">⚽</span>
+      <span class="category-label">Sports</span>
+    </a>
+    <a class="category-card books" href="Books.html">
+      <span class="category-icon">📚</span>
+      <span class="category-label">Books</span>
+    </a>
+    <a class="category-card toys" href="Toys.html">
+      <span class="category-icon">🎮</span>
+      <span class="category-label">Toys</span>
+    </a>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🛍️</div>
+      <h3>Local Shops</h3>
+      <p>Discover trusted shops in your neighborhood</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚚</div>
+      <h3>Fast Delivery</h3>
+      <p>Get products delivered to your doorstep</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>Secure Payments</h3>
+      <p>Safe UPI & COD payment options</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⏱️</div>
+      <h3>Real-time Updates</h3>
+      <p>Track your orders in real-time</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-card">
+    <h2>Ready to Start Your Shop?</h2>
+    <p>Join thousands of shop owners who are growing their business with ShopEase. Easy setup, powerful tools, and dedicated support.</p>
+    <a class="cta-button" href="register.html">Register Your Shop →</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h3>FOOTER MENU</h3>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="shop.html">Products</a></li>
+        <li><a href="category.html">Collection</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="faq.html">FAQ's</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Policies</h3>
+      <ul>
+        <li><a href="Terms&Conditions.html">Refund Policy</a></li>
+        <li><a href="Terms&Conditions.html">Privacy Policy</a></li>
+        <li><a href="Terms&Conditions.html">Shipping Policy</a></li>
+        <li><a href="Terms&Conditions.html">Terms of Service</a></li>
+        <li><a href="contact.html">Contact Information</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Stay Connected</h3>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Shopease, Powered by Shopify</p>
+    <a class="footer-bottom-link" href="Terms&Conditions.html">Terms and Policies</a>
+  </div>
+</footer>
+
+</body>
+<script src="script.js"></script>
+
+</html>
